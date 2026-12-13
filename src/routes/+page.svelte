@@ -77,7 +77,6 @@
 				<dd>アクセシビリティカンファレンス福岡実行委員会</dd>
 			</div>
 		</dl>
-		<p class="note">登壇者などの詳細は、続報をお待ちください。</p>
 	</Section>
 	<Section width="narrow">
 		<Heading level={2} id="speakers">登壇者</Heading>
@@ -542,13 +541,6 @@
 		text-decoration: underline dashed;
 		text-underline-offset: 0.4em;
 		text-decoration-thickness: 1px;
-	}
-
-	.note {
-		margin-block-start: 2rem;
-		font-size: 1.2rem;
-		line-height: 1.8;
-		text-align: center;
 	}
 
 	a {
