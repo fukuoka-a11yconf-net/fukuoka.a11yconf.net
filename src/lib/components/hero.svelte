@@ -42,9 +42,15 @@
 						>皆さんの参加やご支援が、このカンファレンスを、そして未来をさらに輝かせるエネルギーになります。</span
 					>
 				</p>
+				<div class="end">
+					<p>
+						イベントは終了しました。多くのご参加ありがとうございました。<br
+						/>アーカイブは後日、YouTubeチャンネルで公開予定です。
+					</p>
+				</div>
 				<div class="archive">
-					<a href="https://fukuoka-a11yconf.connpass.com/event/404619/" target="_blank"
-						>connpassで参加登録</a
+					<a href="https://www.youtube.com/@fukuoka-a11yconf" target="_blank"
+						>YouTubeチャンネル登録</a
 					>
 				</div>
 			</div>
